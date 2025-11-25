@@ -1,0 +1,63 @@
+.body{
+    background-image: url("Background.png");
+    background-size: cover;
+    text-align: center;
+}
+.regular{
+    background-image: url("Background_3.png");
+    background-size: cover;
+    text-align: center;
+}
+.fors{
+    background-image: url("Background_2.png");
+    background-size: cover;
+    text-align: center;
+}
+.fumble{
+    background-image: url("fumble.png");
+    background-size: cover;
+    text-align: center;
+}
+.titles{
+color: rgb(62, 165, 255);
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 50px;
+}
+.rms{
+color: rgb(243, 253, 255);
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+width: 40%;
+text-align: center;
+margin-left: 375px;
+}
+.fs{
+    color: rgb(103, 119, 189);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.fss{
+    color: rgb(255, 225, 0);
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.RED{
+    color: rgb(255, 217, 0);
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Warn{
+    width: 10px;
+}
+.ok{
+    color: rgb(255, 211, 211);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.ko{
+    color: rgb(225, 43, 43);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.wok{
+    color: rgb(72, 42, 96);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
